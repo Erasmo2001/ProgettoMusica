@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "nome": "Italodisco",
+    "anno": 2023,
+    "autore": "The Kolors",
+    "genere": "pop"
+  },
+  {
+    "id": 2,
+    "nome": "Brividi",
+    "anno": 2022,
+    "autore": "Mahmood & Blanco",
+    "genere": "pop"
+  },
+  {
+    "id": 3,
+    "nome": "Due vite",
+    "anno": 2023,
+    "autore": "Marco Mengoni",
+    "genere": "pop"
+  },
+  {
+    "id": 4,
+    "nome": "Cenere",
+    "anno": 2023,
+    "autore": "Lazza",
+    "genere": "rap"
+  },
+  {
+    "id": 5,
+    "nome": "Bellissima",
+    "anno": 2022,
+    "autore": "Annalisa",
+    "genere": "pop"
+  },
+  {
+    "id": 6,
+    "nome": "Supereroi",
+    "anno": 2023,
+    "autore": "Mr. Rain",
+    "genere": "pop"
+  },
+  {
+    "id": 7,
+    "nome": "Mare di guai",
+    "anno": 2023,
+    "autore": "Ariete",
+    "genere": "indie"
+  },
+  {
+    "id": 8,
+    "nome": "Tango",
+    "anno": 2023,
+    "autore": "Tananai",
+    "genere": "pop"
+  },
+  {
+    "id": 9,
+    "nome": "Made in Italy",
+    "anno": 2023,
+    "autore": "Rosa Chemical",
+    "genere": "pop"
+  },
+  {
+    "id": 10,
+    "nome": "Mon Amour",
+    "anno": 2023,
+    "autore": "Annalisa",
+    "genere": "pop"
+  },
+  {
+    "id": 11,
+    "nome": "Quevedo: Bzrp Music Sessions, Vol. 52 (Remix Italiano)",
+    "anno": 2023,
+    "autore": "Rkomi & Irama",
+    "genere": "trap"
+  },
+  {
+    "id": 12,
+    "nome": "Figli di papà",
+    "anno": 2022,
+    "autore": "Ghali",
+    "genere": "rap"
+  },
+  {
+    "id": 13,
+    "nome": "Mi fai impazzire",
+    "anno": 2021,
+    "autore": "Blanco & Sfera Ebbasta",
+    "genere": "trap"
+  },
+  {
+    "id": 14,
+    "nome": "La prima festa del mondo",
+    "anno": 2024,
+    "autore": "Tananai",
+    "genere": "pop"
+  },
+  {
+    "id": 15,
+    "nome": "Luna piena",
+    "anno": 2024,
+    "autore": "Tedua",
+    "genere": "rap"
+  },
+  {
+    "id": 16,
+    "nome": "Punto",
+    "anno": 2024,
+    "autore": "Carl Brave",
+    "genere": "indie"
+  },
+  {
+    "id": 17,
+    "nome": "Alè",
+    "anno": 2024,
+    "autore": "Achille Lauro",
+    "genere": "pop"
+  },
+  {
+    "id": 18,
+    "nome": "Parafulmini",
+    "anno": 2023,
+    "autore": "Ernia, Bresh & Fabri Fibra",
+    "genere": "rap"
+  },
+  {
+    "id": 19,
+    "nome": "Ci pensiamo domani",
+    "anno": 2023,
+    "autore": "Angelina Mango",
+    "genere": "pop"
+  },
+  {
+    "id": 20,
+    "nome": "Gotham",
+    "anno": 2021,
+    "autore": "Madame",
+    "genere": "indie"
+  }
+]
